@@ -47,3 +47,17 @@ def app_pembagian():
         print("Error: Tidak bisa membagi dengan nol")
     print("=== Program pembagian selesai ===")
     input("Enter untuk lanjut")
+
+def app_persegi_panjang():
+    print("=== PROGRAM LUAS PERSEGI PANJANG ===")
+    try:
+        panjang = int(input("panjang: "))
+        lebar = int(input("lebar: "))
+        hasil = panjang * lebar
+        print("hasil pembagian", hasil)
+    except ValueError:
+        print("Error: Masukkan angka yang valid")
+    except ZeroDivisionError:
+        print("Error: Tidak bisa membagi dengan nol")
+    print("=== Program LUAS PERSEGI PANJANG selesai ===")
+    input("Enter untuk lanjut")

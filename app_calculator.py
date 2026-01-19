@@ -7,7 +7,8 @@ if __name__ == "__main__":
         print("2. Pengurangan")
         print("3. Perkalian")
         print("4. Pembagian")
-        print("5. Keluar")
+        print("5. Luas persegi panjang")
+        print("6. Keluar")
         print("=== PROGRAM KALKULATOR SEDERHANA ===")
 
         try:
@@ -22,6 +23,8 @@ if __name__ == "__main__":
             elif pilihan == 4:
                 operasi.app_pembagian()
             elif pilihan == 5:
+                operasi.app_persegi_panjang()
+            elif pilihan == 6:
                 print("=== SAMPAI JUMPA LAGI ===")
                 break
             else:
